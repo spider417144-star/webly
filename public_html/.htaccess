@@ -1,0 +1,27 @@
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^rajasthan-tour-detail/([^/.]+)/?$ rajasthan-tour-detail.php?metatitle=$1 [L]
+RewriteRule ^india-tour-detail/([^/.]+)/?$ india-tour-detail.php?metatitle=$1 [L]
+RewriteRule ^service-detail/([^/.]+)/?$ service-detail.php?metatitle=$1 [L]
+RewriteRule ^camps-safari-detail/([^/.]+)/?$ camps-safari-detail.php?metatitle=$1 [L]
+RewriteRule ^tour-detail/([^/.]+)/?$ tour-detail.php?metatitle=$1 [L]
+RewriteRule ^exclusive-tours/([^/.]+)/?$ exclusive-tours.php?metatitle=$1 [L]
+RewriteRule ^about-rajasthan/([^/.]+)/?$ about-rajasthan.php?metatitle=$1 [L]
+RewriteRule ^blog/([^/.]+)/?$ blog.php?metatitle=$1 [L]
+RewriteRule ^wildlife-tour-detail/([^/.]+)/?$ wildlife-tour-detail.php?metatitle=$1 [L]
+RewriteRule ^theme-tour-detail/([^/.]+)/?$ theme-tour-detail.php?metatitle=$1 [L]
+RewriteRule ^rural-tour-detail/([^/.]+)/?$ rural-tour-detail.php?metatitle=$1 [L]
+RewriteRule ^heritage-tour-detail/([^/.]+)/?$ heritage-tour-detail.php?metatitle=$1 [L]
+RewriteRule ^spiritual-tour-detail/([^/.]+)/?$ spiritual-tour-detail.php?metatitle=$1 [L]
+RewriteRule ^wonderful-rajasthan-detail/([^/.]+)/?$ wonderful-rajasthan-detail.php?metatitle=$1 [L]
+RewriteRule ^rajasthan-vacations/([^/.]+)/?$ rajasthan-vacations.php?metatitle=$1 [L]
+RewriteRule ^fleets/([^/.]+)/?$ fleets.php?title=$1 [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ $1.php [L]
+
+
+
+
+   
